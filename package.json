@@ -1,0 +1,1 @@
+{"description":"Neon Blaster — a tiny original arcade space shooter. Entry for the make.fun best-arcade-game bounty.","devDependencies":{"playwright-core":"^1.65.1"},"license":"MIT","name":"neon-blaster","private":true,"scripts":{"dossier":"MAKEFUN_OUTPUT_DIR=out node main.ts","shots":"node scripts/shots.mjs","smoke":"node scripts/smoke.mjs"},"type":"module","version":"1.0.0"}
